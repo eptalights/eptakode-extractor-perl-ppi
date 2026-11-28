@@ -1,0 +1,5 @@
+[project]
+project_id = "your-project-id"
+extractor_output_path = "./extractor-output"
+code_type = "gcc_gimple"
+local_database_path = "./db.sqlite"

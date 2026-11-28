@@ -1,0 +1,9 @@
+
+# FUSE leftovers (created when a file is replaced/deleted while still open)
+.fuse_hidden*
+
+__pycache__/
+*.pyc
+output/
+.DS_Store
+**/.DS_Store
